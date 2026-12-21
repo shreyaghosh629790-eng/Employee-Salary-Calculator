@@ -1,7 +1,7 @@
 #Employee Salary Calculator
 
 def salary():
-    name = input("Enter employee name: ")
+    name = input("Enter Employee Name")
     emp_id = input("Enter employee ID: ")
     designation = input("Enter designation: ")
     basic = float(input("Enter basic salary: "))
